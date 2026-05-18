@@ -11,7 +11,8 @@ import { Risk } from '../models/risk.model';
 
 @Injectable({ providedIn: 'root' })
 export class ApiService {
-  private readonly baseUrl = 'http://localhost:8000';
+  // private readonly baseUrl = 'http://localhost:8000';
+  private readonly baseUrl = 'https://multifamily-ops-backend-628380369194.us-central1.run.app/';
 
   constructor(private readonly http: HttpClient) {}
 

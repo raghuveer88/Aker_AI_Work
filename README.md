@@ -1,130 +1,81 @@
 # Multifamily Operations Intelligence Agent
 
-An interview-ready full-stack AI platform prototype for multifamily real estate operations. It helps asset managers, property teams, and leadership review property health, risk, rent upside, renewal exposure, maintenance clusters, and investor-ready updates.
+A full-stack AI dashboard for analyzing multifamily property operations. The app combines structured property data with weekly operating reports to help teams review occupancy, rent upside, renewal risk, maintenance issues, and property-level performance in one place.
 
-## Problem Statement
+## What It Does
 
-Multifamily operators often have structured data in rent rolls, maintenance systems, renewal trackers, and renovation trackers, while weekly operating commentary lives in unstructured reports. Generic chatbots are risky here because they can invent numbers. This project separates deterministic calculations from LLM synthesis so business-critical metrics stay auditable.
+Multifamily operations data is usually spread across rent rolls, maintenance trackers, renewal files, renovation updates, and weekly reports. This project brings those sources together and provides a grounded AI assistant that can answer property-specific questions about each property.
 
-## Why This Matters
+The system keeps important numbers deterministic and uses the LLM only to explain results in clear business language.
 
-Asset managers need fast answers to questions like:
+## Features
 
-- Which property needs attention based on the latest available operating report?
-- Are renewal expirations becoming a revenue risk?
-- Where is rent upside concentrated?
-- Are maintenance issues clustered by building or category?
-- Is the data reliable enough to recommend action?
+- Property overview dashboard with occupancy, vacancy, rent upside, and risk metrics
+- AI assistant for asking questions about a selected property
+- Retrieval over weekly operating reports using ChromaDB
+- Property-filtered report search to avoid mixing context across properties
+- Deterministic metrics using Pandas, SQL, and backend services
+- Risk detection for maintenance clusters, renewal exposure, rent leakage, renovation delays, and data quality issues
+- Investor update generation from structured metrics and report context
+- Diagnostics page to inspect ingestion, retrieval, sources, confidence, and tool calls
+- Docker Compose setup for local development
 
-This app turns those workflows into a grounded internal AI platform, not a generic chatbot.
+## Tech Stack
 
-## Key Features
+**Backend:** Python, FastAPI, SQLite, SQLAlchemy, Pandas, ChromaDB, sentence-transformers, OpenAI, pytest
 
-- FastAPI backend with SQLite structured storage
-- Pandas/SQL deterministic metrics for occupancy, rent upside, expiring leases, maintenance counts, and renovation progress
-- Rule-based risk engine for maintenance clusters, renewal exposure, rent leakage, renovation delays, and data quality
-- ChromaDB vector search over weekly operating reports
-- OpenAI function calling for safe tool selection
-- Allowlisted backend tool registry that maps public tool names to deterministic Python functions
-- Local sentence-transformer embeddings using `sentence-transformers/all-MiniLM-L6-v2`
-- OpenAI only for final natural-language synthesis
-- Angular enterprise-style dashboard with Overview, Ask AI, Rent Roll, Risks, Investor Update, and Diagnostics pages
-- Source citations, confidence labels, tool call traces, and metrics-used inspection
-- Docker Compose support
-- Pytest coverage for metrics, risk rules, retrieval, API behavior, and missing OpenAI key handling
+**Frontend:** Angular, TypeScript, Angular Router, Angular services, custom CSS
+
+**Infra:** Docker, Docker Compose
 
 ## Architecture
 
 ```text
-CSV files                      Weekly operating reports
-  |                                      |
-  v                                      v
-Pandas cleaning                  Text chunking
-  |                                      |
-  v                                      v
-SQLite tables                 Local sentence-transformer embeddings
-  |                                      |
-  v                                      v
-Deterministic tools              ChromaDB collection
-  |                                      |
-  +------ OpenAI function-calling planner ------+
-                    |
-                    v
-      Allowlisted backend tool execution
-                    |
-                    v
-      Grounded prompt with tool outputs and sources
-                    |
-                    v
-       OpenAI final plain-text synthesis
-                    |
-                    v
-          FastAPI response to Angular UI
+CSV files                    Weekly reports
+   |                               |
+   v                               v
+Pandas cleaning              Text chunking
+   |                               |
+   v                               v
+SQLite tables                Local embeddings
+   |                               |
+   v                               v
+Metrics and risk tools       ChromaDB
+   |                               |
+   +----------- AI assistant -------+
+                  |
+                  v
+        Grounded business response
+                  |
+                  v
+             Angular dashboard
 ```
 
-## Tech Stack
+## How It Works
 
-Backend: Python, FastAPI, SQLite, SQLAlchemy, Pandas, ChromaDB, sentence-transformers, OpenAI, pytest
+1. CSV files are loaded from the `data/` folder.
+2. Structured data is cleaned and stored in SQLite.
+3. Weekly operating reports are chunked and embedded locally.
+4. ChromaDB stores report chunks with property metadata.
+5. The frontend lets the user select a property and ask questions.
+6. Backend tools calculate metrics and risks deterministically.
+7. The LLM receives grounded tool outputs and retrieved report snippets.
+8. The final answer includes sources, confidence, and metrics used.
 
-Frontend: Angular, TypeScript, Angular Router, Angular services, custom CSS
+## Why Deterministic Metrics Matter
 
-Infrastructure: Docker, Docker Compose
+The LLM does not calculate occupancy, rent upside, expiring leases, maintenance counts, renovation counts, or risk flags.
 
-## Data Flow
+Those values come from backend logic in the metrics and risk engine. This keeps business-critical numbers auditable while still allowing the AI assistant to explain the results clearly.
 
-1. `POST /ingest` reads CSVs from `data/`.
-2. Structured rows are cleaned and loaded into SQLite.
-3. Weekly reports in `data/ops_reports/` are chunked.
-4. Chunks are embedded locally with `sentence-transformers/all-MiniLM-L6-v2`.
-5. Chunks are stored in a persistent ChromaDB collection.
-6. User selects a property in Angular.
-7. The backend calculates metrics and risks deterministically.
-8. The retriever fetches property-filtered report snippets.
-9. OpenAI generates the final business-friendly answer from grounded context only.
+## Main Pages
 
-## RAG Pipeline
-
-The RAG layer is only for qualitative report context. `retrieve_ops_reports(property_id, query)` applies a ChromaDB metadata filter:
-
-```python
-where={"property_id": property_id}
-```
-
-That prevents a Canfield Park question from citing Harbor Ridge reports.
-
-For current-status questions, the agent uses `get_latest_report_date(property_id)` and `retrieve_latest_ops_report(property_id, query)`. It does not assume there is always a report for the current calendar week. It prefers chunks from the latest available operating report for the selected property, and includes one or two prior report chunks only when the question asks about recent change or comparison.
-
-## Tool-Using Agent
-
-The app is now a tool-using RAG agent, not a basic RAG chatbot. OpenAI function calling is used for tool selection: the model sees safe public tool names such as `property_overview`, `lease_expirations`, `rent_upside`, `risk_summary`, `latest_report_context`, and `semantic_report_search`.
-
-The backend validates every requested tool against `TOOL_REGISTRY` before execution. Unknown tools are ignored, property_id comes from the API request rather than the model, lease windows are limited to 30/60/90 days, top-unit limits are capped, and retrieval always filters by property_id. The executed tools map to existing deterministic functions such as `get_property_overview_metrics`, `get_expiring_leases`, `calculate_rent_upside`, `get_top_rent_upside_units`, `get_maintenance_summary`, `get_renovation_summary`, `get_risks`, `detect_data_quality_risks`, `retrieve_latest_ops_report`, and `retrieve_ops_reports`.
-
-A deterministic fallback tool plan remains as a reliability fallback if OpenAI tool planning fails or returns no valid allowlisted tools.
-
-## Deterministic Tools vs LLM Synthesis
-
-The LLM does not calculate:
-
-- occupancy
-- vacant units
-- rent upside
-- expiring leases
-- maintenance counts
-- renovation counts
-- risk flags
-
-Those values come from `backend/app/services/metrics.py` and `backend/app/services/risk_engine.py`. OpenAI receives only summarized tool outputs and retrieved snippets, then writes a concise plain-text explanation.
-
-## Risk Engine
-
-The deterministic risk engine flags:
-
-- maintenance clusters: 4 or more active recent tickets in the same building/category
-- renewal exposure: many leases expiring in 60 days with low renewal probability
-- rent leakage: occupied/notice units more than $150 below market
-- renovation delays: delayed or overdue projects
-- data quality: duplicate units, missing lease ends, negative rents, invalid statuses, missing property identifiers
+- **Overview:** property health, key metrics, risks, and recommended actions
+- **Ask AI:** grounded property Q&A with sources and confidence
+- **Rent Roll:** unit-level rent data and rent upside
+- **Risks:** risk cards grouped by severity
+- **Investor Update:** generated property summary
+- **Diagnostics:** ingestion status, retrieval test, and system checks
 
 ## API Endpoints
 
@@ -139,31 +90,71 @@ The deterministic risk engine flags:
 - `GET /diagnostics`
 - `POST /diagnostics/retrieve`
 
-## Angular UI Walkthrough
+## Run Locally
 
-- Overview: metric cards, executive summary, top risks, recommended actions
-- Ask AI: demo prompts, grounded answer, sources, confidence, tool calls, metrics used
-- Rent Roll: total upside, top upside unit, searchable/filterable unit table
-- Risks: risk cards grouped by severity
-- Investor Update: one-click investor update generation
-- Diagnostics: ingestion status, row counts, Chroma chunk count, embedding model, retrieval test
+### Prerequisites
 
-## Setup
+Make sure you have these installed:
 
-Backend:
+- Python 3.10+
+- Node.js and npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-repo-url>
+cd <your-project-folder>
+```
+
+### 2. Start the Backend
 
 ```bash
 cd backend
+
 python -m venv .venv
+
 # Windows
 .venv\Scripts\activate
+
 # macOS/Linux
 source .venv/bin/activate
+
 pip install -r requirements.txt
+```
+
+Create a `.env` file inside the `backend` folder:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+OPENAI_MODEL=gpt-4o-mini
+EMBEDDING_PROVIDER=local
+LOCAL_EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+DATABASE_URL=sqlite:///./multifamily_ops.db
+CHROMA_PERSIST_DIR=./chroma_db
+```
+
+Run the backend server:
+
+```bash
 uvicorn app.main:app --reload
 ```
 
-Frontend:
+The backend will run at:
+
+```text
+http://localhost:8000
+```
+
+You can check if it is running by opening:
+
+```text
+http://localhost:8000/health
+```
+
+### 3. Start the Frontend
+
+Open a new terminal from the project root and run:
 
 ```bash
 cd frontend
@@ -171,135 +162,53 @@ npm install
 npm start
 ```
 
-Generate sample data again if needed:
+The frontend will run at:
 
-```bash
-python scripts/generate_sample_data.py
+```text
+http://localhost:4200
 ```
 
-Then open `http://localhost:4200`, go to Diagnostics, and click Run Ingestion.
+### 4. Load the Data
 
-## Docker
+After both backend and frontend are running:
 
-Create a `.env` file from `.env.example`, set `OPENAI_API_KEY`, then run:
+1. Open `http://localhost:4200`
+2. Go to the **Diagnostics** page
+3. Click **Run Ingestion**
+
+This loads the CSV files into SQLite and indexes the weekly operating reports into ChromaDB.
+
+## Run with Docker
+
+Create a `.env` file from `.env.example` and add your OpenAI key:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+OPENAI_MODEL=gpt-4o-mini
+EMBEDDING_PROVIDER=local
+LOCAL_EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+DATABASE_URL=sqlite:///./multifamily_ops.db
+CHROMA_PERSIST_DIR=./chroma_db
+```
+
+Then run:
 
 ```bash
 docker compose up --build
 ```
 
-Backend runs on `http://localhost:8000`. Frontend runs on `http://localhost:4200`.
-
-## Environment Variables
-
-- `OPENAI_API_KEY`: required for `/chat` and `/generate-investor-update`
-- `OPENAI_MODEL`: defaults to `gpt-4o-mini`
-- `EMBEDDING_PROVIDER`: `local`
-- `LOCAL_EMBEDDING_MODEL`: defaults to `sentence-transformers/all-MiniLM-L6-v2`
-- `DATABASE_URL`: defaults to `sqlite:///./multifamily_ops.db`
-- `CHROMA_PERSIST_DIR`: defaults to `./chroma_db`
-- `LANGSMITH_TRACING`: optional tracing flag, set to `true` to trace OpenAI planner/final-response calls
-- `LANGSMITH_ENDPOINT`: defaults to `https://api.smith.langchain.com`
-- `LANGSMITH_API_KEY`: optional LangSmith API key
-- `LANGSMITH_PROJECT`: optional LangSmith project name, for example `Aker AI`
-
-If `OPENAI_API_KEY` is missing, AI endpoints return:
+Backend:
 
 ```text
-OPENAI_API_KEY is not configured. Please set it in your environment.
+http://localhost:8000
 ```
 
-## Demo Prompts
-
-- What is the latest status of this property?
-- What are the top risks from the latest available report?
-- What changed compared with the previous report?
-- Which leases expire in the next 60 days?
-- Which units have the highest rent upside?
-- Is the data reliable enough to make a recommendation?
-- Draft an investor update for Canfield Park.
-- Which property needs the most attention?
-
-## Example Response Style
+Frontend:
 
 ```text
-Based on the latest available operating report dated 2026-05-14, Canfield Park is stable overall but Building B needs attention.
-
-Occupancy:
-Current occupancy is 86.2%, with 8 vacant units and 6 make-ready units.
-
-Key risks:
-1. Building B has a cluster of HVAC and water-related tickets.
-2. Several leases expire in the next 60 days.
-3. Monthly rent upside remains available in occupied and notice units.
-
-Recommended actions:
-1. Schedule a vendor inspection for Building B.
-2. Prioritize renewal outreach for near-term expirations.
-3. Review top upside units before finalizing renewal offers.
-
-Confidence:
-High for structured metrics. Medium for maintenance root cause because vendor inspection data is not included.
-
-Sources used:
-canfield_weekly_report_2026_05_14.txt, report date 2026-05-14
-rent_roll.csv
-maintenance_tickets.csv
-renewals.csv
+http://localhost:4200
 ```
 
-## Tests
 
-```bash
-python -m pytest backend/tests
-```
 
-Current local result: `26 passed`.
 
-## Design Decisions and Tradeoffs
-
-- Structured and unstructured data are separated because they need different reliability treatment.
-- Metrics are deterministic because operational and investor-facing numbers must be auditable.
-- RAG is used for qualitative report context, not arithmetic.
-- OpenAI function calling chooses tools, but deterministic backend functions still calculate exact business metrics.
-- The backend validates and executes only allowlisted tools from the registry.
-- The system does not assume there is always a report for the current calendar week. For current-status questions, it uses the latest available operating report for the selected property.
-- Local embeddings avoid OpenAI embedding API cost.
-- ChromaDB is lightweight and easy to run locally for a prototype.
-- The agent uses OpenAI function calling for tool selection, with a deterministic fallback tool plan for reliability.
-- SQLite keeps the demo portable; production would likely use Postgres or a warehouse.
-
-## Production Extensions
-
-- Connect to Yardi, RealPage, Entrata, SharePoint, Juniper Square, Slack, Fireflies, Gmail, Microsoft 365, and monday.com
-- Add auth, RBAC, audit logging, and tenant isolation
-- Replace SQLite with Postgres or Snowflake
-- Add scheduled ingestion jobs and freshness checks
-- Add eval datasets for answer grounding and risk classification
-- Add human approval workflows for investor updates
-- Add observability for retrieval quality, model latency, and prompt versions
-
-## Interview Talking Points
-
-- “I separated structured metrics from unstructured operating context.”
-- “All business-critical numbers come from deterministic SQL/Pandas tools.”
-- “RAG is used only for qualitative evidence from weekly reports.”
-- "The first version used keyword routing for simplicity. I upgraded it to OpenAI function calling so the model can select tools based on natural language. The backend still validates every requested tool against an allowlist and executes only deterministic functions. This gives the flexibility of an agentic workflow while preserving reliability and safety."
-- “I used local sentence-transformer embeddings to avoid embedding API cost.”
-- “OpenAI is only used for final language synthesis.”
-- “The UI shows tool calls, sources, confidence, and metrics used so it feels like an internal platform.”
-- “The diagnostics page proves the ingestion and retrieval pipeline are real.”
-- “Data quality risks are first-class because bad source data should reduce confidence.”
-
-## Latest-Report RAG Talking Points
-
-- One RAG issue I noticed was that synthetic weekly reports were too similar, which can confuse semantic retrieval. I improved this by making reports more property-specific, filtering retrieval by property_id, attaching report_date metadata, and preferring the latest available report for current-status questions.
-- The system does not assume there is always a report for the current calendar week. For current-status questions, it uses the latest available operating report for the selected property.
-
-## Limitations
-
-- Synthetic data only
-- The fallback tool plan is intentionally simple and deterministic
-- ChromaDB and SQLite are local single-node services
-- No authentication or user-level permissions
-- No streaming responses
-- No production eval harness beyond unit/smoke tests

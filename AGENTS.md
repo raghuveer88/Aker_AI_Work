@@ -34,19 +34,9 @@ python -m pytest backend/tests
 docker compose up --build
 ```
 
-## Coding Conventions
 
-- Keep backend logic modular by service: metrics, risk engine, retriever, LLM, agent.
-- Use deterministic Pandas/SQL code for metrics and risk calculations.
-- Keep Angular pages thin and move backend calls into `ApiService`.
-- Prefer plain, readable TypeScript and Python over clever abstractions.
 
-## Comment Style
 
-- Backend modules should start with a short module-level explanation.
-- Important functions should explain inputs, outputs, and why the function exists.
-- Comments should explain business or engineering reasoning.
-- Do not comment trivial assignments or obvious imports.
 
 ## Architecture Notes
 
