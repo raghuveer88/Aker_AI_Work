@@ -1,0 +1,8 @@
+<label class="selector">
+  <span>Property</span>
+  <select class="field" [ngModel]="selected" (ngModelChange)="onChange($event)" [disabled]="loading || !properties.length">
+    <option *ngFor="let property of properties" [value]="property.property_id">{{ property.property_name }}</option>
+  </select>
+  <small *ngIf="error">{{ error }}</small>
+</label>
+

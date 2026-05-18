@@ -1,0 +1,34 @@
+<section class="page">
+  <section class="panel">
+    <h2>Ask the operations agent</h2>
+    <div class="prompt-grid">
+      <button class="secondary" *ngFor="let prompt of prompts" (click)="ask(prompt)">{{ prompt }}</button>
+    </div>
+    <div class="composer">
+      <textarea class="field" rows="3" [(ngModel)]="question"></textarea>
+      <button (click)="ask()" [disabled]="loading || !question.trim()">{{ loading ? 'Analyzing...' : 'Ask AI' }}</button>
+    </div>
+  </section>
+
+  <app-error-state *ngIf="error" [message]="error"></app-error-state>
+
+  <section class="panel response" *ngIf="response">
+    <div class="response-header">
+      <h2>Grounded answer</h2>
+      <app-confidence-badge [confidence]="response.confidence"></app-confidence-badge>
+    </div>
+    <p class="preline">{{ response.answer }}</p>
+    <app-source-list [sources]="response.sources"></app-source-list>
+    <app-tool-call-list
+      [toolCalls]="response.tool_calls"
+      [plannerType]="response.planner_type || ''"
+      [selectedTools]="response.selected_tools || []"
+      [executedTools]="response.executed_tools || []"
+      [fallbackUsed]="response.fallback_used">
+    </app-tool-call-list>
+    <details>
+      <summary>Metrics used</summary>
+      <pre>{{ response.metrics_used | json }}</pre>
+    </details>
+  </section>
+</section>

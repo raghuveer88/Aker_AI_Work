@@ -1,0 +1,38 @@
+<section class="page">
+  <section class="panel hero-action">
+    <div>
+      <h2>System diagnostics</h2>
+      <p class="muted">Validate SQLite ingestion, ChromaDB indexing, local embeddings, and OpenAI configuration.</p>
+    </div>
+    <button (click)="ingest()" [disabled]="ingesting">{{ ingesting ? 'Ingesting...' : 'Run Ingestion' }}</button>
+  </section>
+
+  <app-loading-state *ngIf="loading" label="Loading diagnostics..."></app-loading-state>
+  <app-error-state *ngIf="error" [message]="error"></app-error-state>
+
+  <section class="panel diag-grid" *ngIf="diagnostics && !loading">
+    <div><span>Database loaded</span><strong>{{ diagnostics.database_loaded ? 'Yes' : 'No' }}</strong></div>
+    <div><span>Rent roll rows</span><strong>{{ diagnostics.rent_roll_rows }}</strong></div>
+    <div><span>Maintenance tickets</span><strong>{{ diagnostics.maintenance_ticket_rows }}</strong></div>
+    <div><span>Renewals</span><strong>{{ diagnostics.renewal_rows }}</strong></div>
+    <div><span>Renovations</span><strong>{{ diagnostics.renovation_rows }}</strong></div>
+    <div><span>Ops chunks indexed</span><strong>{{ diagnostics.ops_chunks_indexed }}</strong></div>
+    <div><span>Vector store</span><strong>{{ diagnostics.vector_store }}</strong></div>
+    <div><span>Embedding provider</span><strong>{{ diagnostics.embedding_provider }}</strong></div>
+    <div><span>Embedding model</span><strong>{{ diagnostics.embedding_model }}</strong></div>
+    <div><span>OpenAI model</span><strong>{{ diagnostics.openai_model }}</strong></div>
+    <div><span>Last ingestion</span><strong>{{ diagnostics.last_ingestion_timestamp || 'Not run' }}</strong></div>
+  </section>
+
+  <section class="panel">
+    <h2>Retrieval test</h2>
+    <div class="toolbar">
+      <input class="field query" [(ngModel)]="query" placeholder="Search latest report context">
+      <button (click)="retrieve()" [disabled]="retrieving || !query.trim()">{{ retrieving ? 'Retrieving...' : 'Retrieve Chunks' }}</button>
+    </div>
+  </section>
+
+  <section class="panel" *ngIf="results.length">
+    <app-source-list [sources]="results"></app-source-list>
+  </section>
+</section>

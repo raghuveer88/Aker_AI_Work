@@ -1,0 +1,38 @@
+.hero-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+h2 {
+  margin: 0 0 8px;
+}
+
+.response {
+  display: grid;
+  gap: 18px;
+}
+
+.response-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+pre {
+  overflow: auto;
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+@media (max-width: 720px) {
+  .hero-action {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+

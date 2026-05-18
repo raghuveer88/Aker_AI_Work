@@ -1,0 +1,274 @@
+ticket_id,property_id,property_name,unit,building,category,priority,status,created_date,description
+T-0001,canfield,Canfield Park,A-404,A,electrical,medium,open,2026-04-10,Outlet or lighting issue requiring technician diagnosis.
+T-0002,canfield,Canfield Park,C-303,C,plumbing,medium,closed,2026-04-25,Fixture backup or slow drain reported by resident.
+T-0003,canfield,Canfield Park,A-222,A,appliance,high,open,2026-05-11,Appliance service request affecting resident satisfaction.
+T-0004,canfield,Canfield Park,A-416,A,water_leak,low,closed,2026-04-05,Water staining observed near ceiling line; vendor follow-up requested.
+T-0005,canfield,Canfield Park,C-424,C,electrical,low,open,2026-05-07,Outlet or lighting issue requiring technician diagnosis.
+T-0006,canfield,Canfield Park,C-303,C,electrical,medium,closed,2026-04-13,Outlet or lighting issue requiring technician diagnosis.
+T-0007,canfield,Canfield Park,C-206,C,pest,medium,in_progress,2026-05-04,Resident requested pest control treatment.
+T-0008,canfield,Canfield Park,C-412,C,plumbing,medium,open,2026-05-13,Fixture backup or slow drain reported by resident.
+T-0009,canfield,Canfield Park,C-121,C,plumbing,medium,closed,2026-04-28,Fixture backup or slow drain reported by resident.
+T-0010,canfield,Canfield Park,B-311,B,water_leak,low,in_progress,2026-04-15,Water staining observed near ceiling line; vendor follow-up requested.
+T-0011,canfield,Canfield Park,B-202,B,electrical,high,open,2026-04-21,Outlet or lighting issue requiring technician diagnosis.
+T-0012,canfield,Canfield Park,C-303,C,plumbing,low,closed,2026-04-30,Fixture backup or slow drain reported by resident.
+T-0013,canfield,Canfield Park,C-303,C,appliance,medium,in_progress,2026-05-12,Appliance service request affecting resident satisfaction.
+T-0014,canfield,Canfield Park,C-121,C,electrical,high,in_progress,2026-05-12,Outlet or lighting issue requiring technician diagnosis.
+T-0015,canfield,Canfield Park,C-424,C,common_area,medium,open,2026-04-30,Common area item noted during manager walk and resident feedback.
+T-0016,canfield,Canfield Park,A-222,A,access,medium,closed,2026-04-27,Entry hardware or access control issue reported.
+T-0017,canfield,Canfield Park,B-117,B,elevator,low,closed,2026-04-01,Elevator service inconsistency noted by residents.
+T-0018,canfield,Canfield Park,B-408,B,elevator,low,closed,2026-05-12,Elevator service inconsistency noted by residents.
+T-0019,canfield,Canfield Park,A-113,A,pest,medium,open,2026-04-25,Resident requested pest control treatment.
+T-0020,canfield,Canfield Park,C-303,C,access,high,open,2026-05-02,Entry hardware or access control issue reported.
+T-0021,canfield,Canfield Park,C-424,C,landscaping,medium,in_progress,2026-04-29,Exterior grounds item requires vendor attention.
+T-0022,canfield,Canfield Park,B-117,B,appliance,low,closed,2026-04-10,Appliance service request affecting resident satisfaction.
+T-0023,canfield,Canfield Park,B-202,B,common_area,low,open,2026-05-13,Common area item noted during manager walk and resident feedback.
+T-0024,canfield,Canfield Park,A-113,A,HVAC,medium,open,2026-04-23,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0025,canfield,Canfield Park,A-222,A,pest,urgent,open,2026-05-08,Resident requested pest control treatment.
+T-0026,canfield,Canfield Park,A-307,A,water_leak,low,closed,2026-05-11,Water staining observed near ceiling line; vendor follow-up requested.
+T-0027,canfield,Canfield Park,A-113,A,plumbing,high,closed,2026-05-12,Fixture backup or slow drain reported by resident.
+T-0028,canfield,Canfield Park,B-420,B,common_area,medium,closed,2026-03-31,Common area item noted during manager walk and resident feedback.
+T-0029,canfield,Canfield Park,A-101,A,plumbing,low,open,2026-04-07,Fixture backup or slow drain reported by resident.
+T-0030,canfield,Canfield Park,A-210,A,common_area,low,closed,2026-05-10,Common area item noted during manager walk and resident feedback.
+T-0031,canfield,Canfield Park,B-214,B,electrical,high,open,2026-04-29,Outlet or lighting issue requiring technician diagnosis.
+T-0032,canfield,Canfield Park,B-408,B,common_area,low,closed,2026-03-31,Common area item noted during manager walk and resident feedback.
+T-0033,canfield,Canfield Park,B-311,B,pest,low,open,2026-04-30,Resident requested pest control treatment.
+T-0034,canfield,Canfield Park,B-105,B,landscaping,low,open,2026-05-08,Exterior grounds item requires vendor attention.
+T-0035,canfield,Canfield Park,A-113,A,access,medium,open,2026-04-18,Entry hardware or access control issue reported.
+T-0036,canfield,Canfield Park,A-404,A,appliance,low,open,2026-04-16,Appliance service request affecting resident satisfaction.
+T-0037,canfield,Canfield Park,B-117,B,plumbing,low,closed,2026-05-04,Fixture backup or slow drain reported by resident.
+T-0038,canfield,Canfield Park,B-420,B,landscaping,high,open,2026-05-12,Exterior grounds item requires vendor attention.
+T-0039,canfield,Canfield Park,B-420,B,plumbing,medium,open,2026-03-30,Fixture backup or slow drain reported by resident.
+T-0040,canfield,Canfield Park,A-319,A,HVAC,high,open,2026-04-01,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0041,canfield,Canfield Park,C-424,C,HVAC,medium,closed,2026-04-19,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0042,canfield,Canfield Park,C-424,C,appliance,high,in_progress,2026-05-08,Appliance service request affecting resident satisfaction.
+T-0043,canfield,Canfield Park,A-319,A,plumbing,high,open,2026-05-14,Fixture backup or slow drain reported by resident.
+T-0044,canfield,Canfield Park,C-206,C,electrical,medium,closed,2026-05-02,Outlet or lighting issue requiring technician diagnosis.
+T-0045,canfield,Canfield Park,A-210,A,plumbing,high,in_progress,2026-04-07,Fixture backup or slow drain reported by resident.
+T-0046,canfield,Canfield Park,B-311,B,HVAC,medium,open,2026-05-10,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0047,canfield,Canfield Park,C-109,C,electrical,high,closed,2026-05-09,Outlet or lighting issue requiring technician diagnosis.
+T-0048,canfield,Canfield Park,B-420,B,plumbing,low,closed,2026-05-12,Fixture backup or slow drain reported by resident.
+T-0049,canfield,Canfield Park,C-303,C,common_area,medium,in_progress,2026-04-19,Common area item noted during manager walk and resident feedback.
+T-0050,canfield,Canfield Park,B-408,B,electrical,low,open,2026-04-22,Outlet or lighting issue requiring technician diagnosis.
+T-0051,canfield,Canfield Park,A-113,A,water_leak,medium,open,2026-05-05,Water staining observed near ceiling line; vendor follow-up requested.
+T-0052,canfield,Canfield Park,C-109,C,pest,medium,in_progress,2026-04-13,Resident requested pest control treatment.
+T-0053,canfield,Canfield Park,C-109,C,plumbing,medium,in_progress,2026-04-27,Fixture backup or slow drain reported by resident.
+T-0054,canfield,Canfield Park,C-412,C,elevator,high,closed,2026-04-29,Elevator service inconsistency noted by residents.
+T-0055,canfield,Canfield Park,A-307,A,HVAC,medium,closed,2026-04-20,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0056,canfield,Canfield Park,B-323,B,water_leak,medium,closed,2026-04-22,Water staining observed near ceiling line; vendor follow-up requested.
+T-0057,canfield,Canfield Park,C-303,C,pest,medium,open,2026-05-03,Resident requested pest control treatment.
+T-0058,canfield,Canfield Park,B-105,B,pest,medium,closed,2026-05-11,Resident requested pest control treatment.
+T-0059,canfield,Canfield Park,B-323,B,landscaping,low,closed,2026-04-30,Exterior grounds item requires vendor attention.
+T-0060,canfield,Canfield Park,B-214,B,appliance,high,in_progress,2026-04-27,Appliance service request affecting resident satisfaction.
+T-0061,canfield,Canfield Park,C-424,C,HVAC,urgent,in_progress,2026-04-30,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0062,canfield,Canfield Park,C-303,C,access,medium,open,2026-05-03,Entry hardware or access control issue reported.
+T-0063,canfield,Canfield Park,C-109,C,access,medium,open,2026-04-07,Entry hardware or access control issue reported.
+T-0064,canfield,Canfield Park,B-202,B,landscaping,low,in_progress,2026-05-05,Exterior grounds item requires vendor attention.
+T-0065,canfield,Canfield Park,C-109,C,water_leak,medium,open,2026-04-10,Water staining observed near ceiling line; vendor follow-up requested.
+T-0066,canfield,Canfield Park,A-113,A,HVAC,low,closed,2026-04-30,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0067,canfield,Canfield Park,C-315,C,HVAC,low,closed,2026-04-23,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0068,canfield,Canfield Park,C-218,C,access,high,open,2026-03-30,Entry hardware or access control issue reported.
+T-0069,canfield,Canfield Park,A-319,A,HVAC,medium,open,2026-05-13,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0070,canfield,Canfield Park,B-420,B,plumbing,urgent,closed,2026-04-11,Fixture backup or slow drain reported by resident.
+T-0071,canfield,Canfield Park,A-101,A,common_area,low,open,2026-04-07,Common area item noted during manager walk and resident feedback.
+T-0072,canfield,Canfield Park,A-319,A,electrical,urgent,closed,2026-04-17,Outlet or lighting issue requiring technician diagnosis.
+T-0073,canfield,Canfield Park,A-113,A,access,medium,closed,2026-05-03,Entry hardware or access control issue reported.
+T-0074,canfield,Canfield Park,B-408,B,access,high,closed,2026-04-30,Entry hardware or access control issue reported.
+T-0075,canfield,Canfield Park,B-202,B,pest,low,open,2026-03-31,Resident requested pest control treatment.
+T-0076,harbor,Harbor Ridge,South-202,South,landscaping,high,closed,2026-04-19,Exterior grounds item requires vendor attention.
+T-0077,harbor,Harbor Ridge,South-202,South,HVAC,high,closed,2026-05-03,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0078,harbor,Harbor Ridge,South-408,South,appliance,high,in_progress,2026-04-04,Appliance service request affecting resident satisfaction.
+T-0079,harbor,Harbor Ridge,South-420,South,access,urgent,open,2026-05-10,Entry hardware or access control issue reported.
+T-0080,harbor,Harbor Ridge,South-323,South,plumbing,medium,closed,2026-03-30,Fixture backup or slow drain reported by resident.
+T-0081,harbor,Harbor Ridge,South-420,South,water_leak,low,open,2026-05-14,Water staining observed near ceiling line; vendor follow-up requested.
+T-0082,harbor,Harbor Ridge,North-210,North,access,medium,closed,2026-04-28,Entry hardware or access control issue reported.
+T-0083,harbor,Harbor Ridge,South-408,South,common_area,urgent,closed,2026-04-16,Common area item noted during manager walk and resident feedback.
+T-0084,harbor,Harbor Ridge,Marina-206,Marina,water_leak,medium,in_progress,2026-04-20,Water staining observed near ceiling line; vendor follow-up requested.
+T-0085,harbor,Harbor Ridge,Marina-315,Marina,landscaping,low,closed,2026-04-03,Exterior grounds item requires vendor attention.
+T-0086,harbor,Harbor Ridge,South-311,South,plumbing,low,open,2026-05-12,Fixture backup or slow drain reported by resident.
+T-0087,harbor,Harbor Ridge,Marina-315,Marina,plumbing,medium,open,2026-04-23,Fixture backup or slow drain reported by resident.
+T-0088,harbor,Harbor Ridge,South-323,South,plumbing,urgent,closed,2026-04-09,Fixture backup or slow drain reported by resident.
+T-0089,harbor,Harbor Ridge,Marina-121,Marina,landscaping,medium,closed,2026-04-05,Exterior grounds item requires vendor attention.
+T-0090,harbor,Harbor Ridge,Marina-109,Marina,electrical,low,closed,2026-04-06,Outlet or lighting issue requiring technician diagnosis.
+T-0091,harbor,Harbor Ridge,South-214,South,access,medium,closed,2026-05-01,Entry hardware or access control issue reported.
+T-0092,harbor,Harbor Ridge,Marina-424,Marina,elevator,low,closed,2026-04-28,Elevator service inconsistency noted by residents.
+T-0093,harbor,Harbor Ridge,South-214,South,HVAC,high,in_progress,2026-04-19,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0094,harbor,Harbor Ridge,Marina-121,Marina,HVAC,low,open,2026-04-21,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0095,harbor,Harbor Ridge,South-214,South,landscaping,low,open,2026-04-14,Exterior grounds item requires vendor attention.
+T-0096,harbor,Harbor Ridge,South-323,South,pest,low,in_progress,2026-05-09,Resident requested pest control treatment.
+T-0097,harbor,Harbor Ridge,North-404,North,water_leak,low,closed,2026-04-13,Water staining observed near ceiling line; vendor follow-up requested.
+T-0098,harbor,Harbor Ridge,Marina-412,Marina,elevator,high,open,2026-04-20,Elevator service inconsistency noted by residents.
+T-0099,harbor,Harbor Ridge,North-101,North,electrical,medium,open,2026-04-16,Outlet or lighting issue requiring technician diagnosis.
+T-0100,harbor,Harbor Ridge,South-311,South,appliance,low,in_progress,2026-04-27,Appliance service request affecting resident satisfaction.
+T-0101,harbor,Harbor Ridge,North-319,North,plumbing,high,closed,2026-05-09,Fixture backup or slow drain reported by resident.
+T-0102,harbor,Harbor Ridge,Marina-206,Marina,landscaping,high,in_progress,2026-04-30,Exterior grounds item requires vendor attention.
+T-0103,harbor,Harbor Ridge,South-420,South,common_area,high,closed,2026-04-10,Common area item noted during manager walk and resident feedback.
+T-0104,harbor,Harbor Ridge,Marina-303,Marina,appliance,medium,open,2026-04-14,Appliance service request affecting resident satisfaction.
+T-0105,harbor,Harbor Ridge,Marina-121,Marina,HVAC,medium,in_progress,2026-04-12,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0106,harbor,Harbor Ridge,Marina-303,Marina,landscaping,high,open,2026-05-05,Exterior grounds item requires vendor attention.
+T-0107,harbor,Harbor Ridge,Marina-424,Marina,electrical,low,closed,2026-05-01,Outlet or lighting issue requiring technician diagnosis.
+T-0108,harbor,Harbor Ridge,South-408,South,plumbing,urgent,in_progress,2026-04-01,Fixture backup or slow drain reported by resident.
+T-0109,harbor,Harbor Ridge,North-210,North,electrical,high,open,2026-04-06,Outlet or lighting issue requiring technician diagnosis.
+T-0110,harbor,Harbor Ridge,North-210,North,plumbing,medium,in_progress,2026-04-20,Fixture backup or slow drain reported by resident.
+T-0111,harbor,Harbor Ridge,North-113,North,elevator,low,closed,2026-04-15,Elevator service inconsistency noted by residents.
+T-0112,harbor,Harbor Ridge,North-319,North,landscaping,medium,in_progress,2026-04-07,Exterior grounds item requires vendor attention.
+T-0113,harbor,Harbor Ridge,North-307,North,electrical,medium,in_progress,2026-05-05,Outlet or lighting issue requiring technician diagnosis.
+T-0114,harbor,Harbor Ridge,South-214,South,plumbing,high,closed,2026-04-08,Fixture backup or slow drain reported by resident.
+T-0115,harbor,Harbor Ridge,North-222,North,access,medium,open,2026-04-18,Entry hardware or access control issue reported.
+T-0116,harbor,Harbor Ridge,Marina-303,Marina,landscaping,low,open,2026-04-14,Exterior grounds item requires vendor attention.
+T-0117,harbor,Harbor Ridge,South-420,South,landscaping,medium,closed,2026-04-06,Exterior grounds item requires vendor attention.
+T-0118,harbor,Harbor Ridge,North-404,North,access,medium,open,2026-03-31,Entry hardware or access control issue reported.
+T-0119,harbor,Harbor Ridge,Marina-412,Marina,access,high,open,2026-05-13,Entry hardware or access control issue reported.
+T-0120,harbor,Harbor Ridge,South-117,South,pest,medium,closed,2026-04-13,Resident requested pest control treatment.
+T-0121,harbor,Harbor Ridge,North-307,North,electrical,medium,closed,2026-04-25,Outlet or lighting issue requiring technician diagnosis.
+T-0122,harbor,Harbor Ridge,North-319,North,pest,low,closed,2026-04-18,Resident requested pest control treatment.
+T-0123,harbor,Harbor Ridge,North-210,North,appliance,high,closed,2026-04-18,Appliance service request affecting resident satisfaction.
+T-0124,harbor,Harbor Ridge,North-101,North,HVAC,low,closed,2026-04-12,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0125,harbor,Harbor Ridge,South-420,South,elevator,high,open,2026-04-19,Elevator service inconsistency noted by residents.
+T-0126,harbor,Harbor Ridge,South-202,South,HVAC,high,open,2026-05-03,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0127,harbor,Harbor Ridge,Marina-109,Marina,appliance,high,in_progress,2026-05-12,Appliance service request affecting resident satisfaction.
+T-0128,brookline,Brookline Hall,West-420,West,appliance,medium,in_progress,2026-04-15,Appliance service request affecting resident satisfaction.
+T-0129,brookline,Brookline Hall,West-117,West,appliance,low,closed,2026-04-13,Appliance service request affecting resident satisfaction.
+T-0130,brookline,Brookline Hall,West-117,West,access,high,in_progress,2026-04-22,Entry hardware or access control issue reported.
+T-0131,brookline,Brookline Hall,West-311,West,appliance,high,open,2026-04-20,Appliance service request affecting resident satisfaction.
+T-0132,brookline,Brookline Hall,West-105,West,common_area,low,open,2026-04-03,Common area item noted during manager walk and resident feedback.
+T-0133,brookline,Brookline Hall,East-113,East,pest,high,open,2026-04-01,Resident requested pest control treatment.
+T-0134,brookline,Brookline Hall,Central-412,Central,access,medium,open,2026-05-14,Entry hardware or access control issue reported.
+T-0135,brookline,Brookline Hall,West-117,West,appliance,medium,closed,2026-04-20,Appliance service request affecting resident satisfaction.
+T-0136,brookline,Brookline Hall,West-105,West,appliance,medium,closed,2026-04-11,Appliance service request affecting resident satisfaction.
+T-0137,brookline,Brookline Hall,Central-315,Central,pest,high,closed,2026-04-02,Resident requested pest control treatment.
+T-0138,brookline,Brookline Hall,East-101,East,access,medium,closed,2026-04-25,Entry hardware or access control issue reported.
+T-0139,brookline,Brookline Hall,Central-121,Central,common_area,medium,open,2026-04-27,Common area item noted during manager walk and resident feedback.
+T-0140,brookline,Brookline Hall,West-420,West,electrical,high,closed,2026-04-11,Outlet or lighting issue requiring technician diagnosis.
+T-0141,brookline,Brookline Hall,Central-109,Central,appliance,medium,closed,2026-04-24,Appliance service request affecting resident satisfaction.
+T-0142,brookline,Brookline Hall,East-113,East,landscaping,medium,closed,2026-04-28,Exterior grounds item requires vendor attention.
+T-0143,brookline,Brookline Hall,Central-424,Central,access,low,closed,2026-04-08,Entry hardware or access control issue reported.
+T-0144,brookline,Brookline Hall,Central-121,Central,common_area,high,closed,2026-04-04,Common area item noted during manager walk and resident feedback.
+T-0145,brookline,Brookline Hall,Central-315,Central,pest,high,closed,2026-05-04,Resident requested pest control treatment.
+T-0146,brookline,Brookline Hall,East-101,East,plumbing,medium,closed,2026-05-06,Fixture backup or slow drain reported by resident.
+T-0147,brookline,Brookline Hall,East-101,East,elevator,low,closed,2026-04-23,Elevator service inconsistency noted by residents.
+T-0148,brookline,Brookline Hall,Central-206,Central,appliance,medium,in_progress,2026-04-23,Appliance service request affecting resident satisfaction.
+T-0149,brookline,Brookline Hall,East-113,East,appliance,high,in_progress,2026-04-04,Appliance service request affecting resident satisfaction.
+T-0150,brookline,Brookline Hall,West-311,West,water_leak,medium,open,2026-04-12,Water staining observed near ceiling line; vendor follow-up requested.
+T-0151,brookline,Brookline Hall,Central-121,Central,appliance,low,open,2026-05-05,Appliance service request affecting resident satisfaction.
+T-0152,brookline,Brookline Hall,Central-206,Central,water_leak,high,open,2026-04-15,Water staining observed near ceiling line; vendor follow-up requested.
+T-0153,brookline,Brookline Hall,East-101,East,appliance,low,closed,2026-04-04,Appliance service request affecting resident satisfaction.
+T-0154,brookline,Brookline Hall,Central-109,Central,appliance,low,closed,2026-05-01,Appliance service request affecting resident satisfaction.
+T-0155,brookline,Brookline Hall,Central-303,Central,appliance,medium,open,2026-05-09,Appliance service request affecting resident satisfaction.
+T-0156,brookline,Brookline Hall,West-408,West,appliance,low,in_progress,2026-04-14,Appliance service request affecting resident satisfaction.
+T-0157,brookline,Brookline Hall,Central-303,Central,landscaping,medium,closed,2026-04-24,Exterior grounds item requires vendor attention.
+T-0158,brookline,Brookline Hall,East-404,East,common_area,high,open,2026-04-29,Common area item noted during manager walk and resident feedback.
+T-0159,brookline,Brookline Hall,West-117,West,plumbing,low,in_progress,2026-04-12,Fixture backup or slow drain reported by resident.
+T-0160,brookline,Brookline Hall,West-311,West,appliance,medium,in_progress,2026-04-26,Appliance service request affecting resident satisfaction.
+T-0161,brookline,Brookline Hall,Central-121,Central,appliance,low,closed,2026-04-01,Appliance service request affecting resident satisfaction.
+T-0162,brookline,Brookline Hall,Central-121,Central,appliance,high,open,2026-05-02,Appliance service request affecting resident satisfaction.
+T-0163,brookline,Brookline Hall,Central-109,Central,HVAC,low,closed,2026-04-30,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0164,brookline,Brookline Hall,West-323,West,access,medium,open,2026-05-04,Entry hardware or access control issue reported.
+T-0165,brookline,Brookline Hall,East-307,East,appliance,medium,open,2026-04-04,Appliance service request affecting resident satisfaction.
+T-0166,brookline,Brookline Hall,West-408,West,landscaping,high,open,2026-04-02,Exterior grounds item requires vendor attention.
+T-0167,brookline,Brookline Hall,West-408,West,appliance,low,open,2026-04-20,Appliance service request affecting resident satisfaction.
+T-0168,brookline,Brookline Hall,East-319,East,electrical,low,closed,2026-04-01,Outlet or lighting issue requiring technician diagnosis.
+T-0169,brookline,Brookline Hall,West-214,West,common_area,medium,closed,2026-04-27,Common area item noted during manager walk and resident feedback.
+T-0170,brookline,Brookline Hall,East-307,East,pest,low,open,2026-04-05,Resident requested pest control treatment.
+T-0171,brookline,Brookline Hall,Central-315,Central,electrical,high,closed,2026-05-02,Outlet or lighting issue requiring technician diagnosis.
+T-0172,brookline,Brookline Hall,Central-303,Central,common_area,medium,open,2026-04-26,Common area item noted during manager walk and resident feedback.
+T-0173,brookline,Brookline Hall,East-222,East,common_area,low,open,2026-04-14,Common area item noted during manager walk and resident feedback.
+T-0174,brookline,Brookline Hall,Central-315,Central,water_leak,low,closed,2026-04-08,Water staining observed near ceiling line; vendor follow-up requested.
+T-0175,brookline,Brookline Hall,East-113,East,HVAC,medium,closed,2026-05-08,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0176,brookline,Brookline Hall,Central-412,Central,appliance,low,open,2026-05-11,Appliance service request affecting resident satisfaction.
+T-0177,brookline,Brookline Hall,East-307,East,appliance,medium,open,2026-04-01,Appliance service request affecting resident satisfaction.
+T-0178,brookline,Brookline Hall,West-214,West,HVAC,low,closed,2026-05-06,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0179,brookline,Brookline Hall,West-323,West,landscaping,low,closed,2026-04-27,Exterior grounds item requires vendor attention.
+T-0180,brookline,Brookline Hall,East-210,East,electrical,medium,in_progress,2026-04-19,Outlet or lighting issue requiring technician diagnosis.
+T-0181,brookline,Brookline Hall,Central-412,Central,common_area,medium,closed,2026-04-14,Common area item noted during manager walk and resident feedback.
+T-0182,brookline,Brookline Hall,West-408,West,plumbing,urgent,closed,2026-03-31,Fixture backup or slow drain reported by resident.
+T-0183,brookline,Brookline Hall,West-214,West,plumbing,medium,in_progress,2026-04-07,Fixture backup or slow drain reported by resident.
+T-0184,brookline,Brookline Hall,East-210,East,common_area,high,closed,2026-04-22,Common area item noted during manager walk and resident feedback.
+T-0185,brookline,Brookline Hall,Central-218,Central,appliance,medium,open,2026-04-13,Appliance service request affecting resident satisfaction.
+T-0186,brookline,Brookline Hall,East-307,East,appliance,high,open,2026-04-24,Appliance service request affecting resident satisfaction.
+T-0187,brookline,Brookline Hall,Central-121,Central,common_area,medium,closed,2026-04-30,Common area item noted during manager walk and resident feedback.
+T-0188,brookline,Brookline Hall,Central-121,Central,pest,medium,closed,2026-03-31,Resident requested pest control treatment.
+T-0189,brookline,Brookline Hall,West-323,West,appliance,medium,closed,2026-04-02,Appliance service request affecting resident satisfaction.
+T-0190,brookline,Brookline Hall,East-113,East,water_leak,medium,open,2026-04-05,Water staining observed near ceiling line; vendor follow-up requested.
+T-0191,brookline,Brookline Hall,East-222,East,common_area,low,closed,2026-04-13,Common area item noted during manager walk and resident feedback.
+T-0192,brookline,Brookline Hall,East-416,East,appliance,low,open,2026-04-27,Appliance service request affecting resident satisfaction.
+T-0193,brookline,Brookline Hall,Central-412,Central,appliance,medium,open,2026-04-29,Appliance service request affecting resident satisfaction.
+T-0194,brookline,Brookline Hall,Central-303,Central,plumbing,low,in_progress,2026-04-13,Fixture backup or slow drain reported by resident.
+T-0195,brookline,Brookline Hall,West-117,West,plumbing,medium,open,2026-04-18,Fixture backup or slow drain reported by resident.
+T-0196,brookline,Brookline Hall,West-311,West,common_area,high,closed,2026-04-05,Common area item noted during manager walk and resident feedback.
+T-0197,brookline,Brookline Hall,East-101,East,common_area,medium,closed,2026-04-15,Common area item noted during manager walk and resident feedback.
+T-0198,cedar,Cedar Run,4-408,4,water_leak,medium,in_progress,2026-04-23,Water staining observed near ceiling line; vendor follow-up requested.
+T-0199,cedar,Cedar Run,3-315,3,common_area,medium,open,2026-05-07,Common area item noted during manager walk and resident feedback.
+T-0200,cedar,Cedar Run,2-202,2,electrical,low,closed,2026-04-04,Outlet or lighting issue requiring technician diagnosis.
+T-0201,cedar,Cedar Run,1-121,1,common_area,medium,closed,2026-05-12,Common area item noted during manager walk and resident feedback.
+T-0202,cedar,Cedar Run,4-412,4,HVAC,low,open,2026-04-05,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0203,cedar,Cedar Run,4-416,4,plumbing,low,closed,2026-05-02,Fixture backup or slow drain reported by resident.
+T-0204,cedar,Cedar Run,4-408,4,landscaping,high,in_progress,2026-04-01,Exterior grounds item requires vendor attention.
+T-0205,cedar,Cedar Run,4-412,4,access,medium,open,2026-04-12,Entry hardware or access control issue reported.
+T-0206,cedar,Cedar Run,2-222,2,pest,medium,closed,2026-04-17,Resident requested pest control treatment.
+T-0207,cedar,Cedar Run,4-420,4,common_area,low,closed,2026-05-03,Common area item noted during manager walk and resident feedback.
+T-0208,cedar,Cedar Run,4-404,4,access,medium,in_progress,2026-04-24,Entry hardware or access control issue reported.
+T-0209,cedar,Cedar Run,4-408,4,electrical,medium,closed,2026-04-23,Outlet or lighting issue requiring technician diagnosis.
+T-0210,cedar,Cedar Run,4-420,4,appliance,medium,closed,2026-03-31,Appliance service request affecting resident satisfaction.
+T-0211,cedar,Cedar Run,2-214,2,water_leak,medium,closed,2026-03-30,Water staining observed near ceiling line; vendor follow-up requested.
+T-0212,cedar,Cedar Run,2-206,2,plumbing,low,open,2026-03-30,Fixture backup or slow drain reported by resident.
+T-0213,cedar,Cedar Run,1-117,1,landscaping,low,closed,2026-04-03,Exterior grounds item requires vendor attention.
+T-0214,cedar,Cedar Run,4-424,4,common_area,medium,in_progress,2026-04-22,Common area item noted during manager walk and resident feedback.
+T-0215,cedar,Cedar Run,4-416,4,common_area,high,open,2026-04-10,Common area item noted during manager walk and resident feedback.
+T-0216,cedar,Cedar Run,2-210,2,appliance,low,in_progress,2026-05-13,Appliance service request affecting resident satisfaction.
+T-0217,cedar,Cedar Run,1-109,1,electrical,medium,closed,2026-05-04,Outlet or lighting issue requiring technician diagnosis.
+T-0218,cedar,Cedar Run,1-121,1,common_area,medium,open,2026-04-26,Common area item noted during manager walk and resident feedback.
+T-0219,cedar,Cedar Run,4-424,4,HVAC,high,closed,2026-04-01,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0220,cedar,Cedar Run,2-202,2,appliance,high,closed,2026-04-12,Appliance service request affecting resident satisfaction.
+T-0221,cedar,Cedar Run,3-315,3,landscaping,high,in_progress,2026-04-20,Exterior grounds item requires vendor attention.
+T-0222,cedar,Cedar Run,2-218,2,landscaping,low,open,2026-05-11,Exterior grounds item requires vendor attention.
+T-0223,cedar,Cedar Run,2-210,2,water_leak,medium,closed,2026-04-04,Water staining observed near ceiling line; vendor follow-up requested.
+T-0224,cedar,Cedar Run,3-303,3,pest,medium,open,2026-04-06,Resident requested pest control treatment.
+T-0225,cedar,Cedar Run,3-303,3,appliance,urgent,open,2026-04-01,Appliance service request affecting resident satisfaction.
+T-0226,cedar,Cedar Run,1-101,1,HVAC,medium,in_progress,2026-05-12,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0227,cedar,Cedar Run,3-319,3,pest,medium,open,2026-04-28,Resident requested pest control treatment.
+T-0228,cedar,Cedar Run,2-222,2,plumbing,high,closed,2026-04-24,Fixture backup or slow drain reported by resident.
+T-0229,cedar,Cedar Run,3-311,3,water_leak,medium,in_progress,2026-04-25,Water staining observed near ceiling line; vendor follow-up requested.
+T-0230,cedar,Cedar Run,4-424,4,water_leak,urgent,in_progress,2026-04-24,Water staining observed near ceiling line; vendor follow-up requested.
+T-0231,cedar,Cedar Run,1-121,1,water_leak,medium,in_progress,2026-05-04,Water staining observed near ceiling line; vendor follow-up requested.
+T-0232,cedar,Cedar Run,2-214,2,plumbing,low,closed,2026-05-01,Fixture backup or slow drain reported by resident.
+T-0233,cedar,Cedar Run,4-416,4,landscaping,urgent,in_progress,2026-04-05,Exterior grounds item requires vendor attention.
+T-0234,cedar,Cedar Run,4-412,4,HVAC,high,in_progress,2026-04-22,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0235,cedar,Cedar Run,1-109,1,plumbing,low,closed,2026-05-12,Fixture backup or slow drain reported by resident.
+T-0236,cedar,Cedar Run,4-408,4,appliance,low,closed,2026-04-10,Appliance service request affecting resident satisfaction.
+T-0237,cedar,Cedar Run,1-121,1,appliance,low,in_progress,2026-04-12,Appliance service request affecting resident satisfaction.
+T-0238,cedar,Cedar Run,2-214,2,electrical,low,closed,2026-05-09,Outlet or lighting issue requiring technician diagnosis.
+T-0239,cedar,Cedar Run,1-105,1,appliance,medium,open,2026-04-04,Appliance service request affecting resident satisfaction.
+T-0240,cedar,Cedar Run,2-206,2,water_leak,low,closed,2026-04-17,Water staining observed near ceiling line; vendor follow-up requested.
+T-0241,cedar,Cedar Run,1-113,1,access,low,closed,2026-05-10,Entry hardware or access control issue reported.
+T-0242,cedar,Cedar Run,1-113,1,HVAC,high,open,2026-05-10,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0243,cedar,Cedar Run,2-202,2,pest,medium,closed,2026-04-30,Resident requested pest control treatment.
+T-0244,cedar,Cedar Run,4-412,4,appliance,low,in_progress,2026-05-13,Appliance service request affecting resident satisfaction.
+T-0245,cedar,Cedar Run,2-202,2,HVAC,high,open,2026-04-07,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0246,cedar,Cedar Run,4-424,4,HVAC,low,open,2026-04-01,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0247,cedar,Cedar Run,4-404,4,appliance,low,open,2026-04-02,Appliance service request affecting resident satisfaction.
+T-0248,cedar,Cedar Run,3-307,3,common_area,medium,open,2026-04-10,Common area item noted during manager walk and resident feedback.
+T-0249,cedar,Cedar Run,1-117,1,landscaping,medium,in_progress,2026-05-14,Exterior grounds item requires vendor attention.
+T-0250,cedar,Cedar Run,2-218,2,HVAC,medium,in_progress,2026-04-06,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0251,cedar,Cedar Run,1-113,1,plumbing,high,open,2026-04-22,Fixture backup or slow drain reported by resident.
+T-0252,cedar,Cedar Run,3-315,3,plumbing,high,open,2026-05-03,Fixture backup or slow drain reported by resident.
+T-0253,cedar,Cedar Run,3-303,3,plumbing,high,closed,2026-04-08,Fixture backup or slow drain reported by resident.
+T-0254,cedar,Cedar Run,1-101,1,access,low,open,2026-05-10,Entry hardware or access control issue reported.
+T-0255,cedar,Cedar Run,3-315,3,common_area,medium,closed,2026-04-13,Common area item noted during manager walk and resident feedback.
+T-0256,cedar,Cedar Run,4-416,4,HVAC,low,open,2026-04-05,Resident reports inconsistent cooling and elevated indoor temperature.
+T-0257,cedar,Cedar Run,1-117,1,electrical,medium,open,2026-04-02,Outlet or lighting issue requiring technician diagnosis.
+T-0258,cedar,Cedar Run,3-303,3,appliance,low,closed,2026-04-24,Appliance service request affecting resident satisfaction.
+T-0259,cedar,Cedar Run,3-319,3,water_leak,medium,closed,2026-03-30,Water staining observed near ceiling line; vendor follow-up requested.
+T-0260,cedar,Cedar Run,2-214,2,plumbing,medium,closed,2026-04-23,Fixture backup or slow drain reported by resident.
+T-0261,cedar,Cedar Run,4-424,4,appliance,medium,open,2026-05-08,Appliance service request affecting resident satisfaction.
+T-0262,cedar,Cedar Run,2-214,2,water_leak,low,closed,2026-05-06,Water staining observed near ceiling line; vendor follow-up requested.
+T-0263,cedar,Cedar Run,4-424,4,common_area,medium,closed,2026-05-13,Common area item noted during manager walk and resident feedback.
+T-0264,cedar,Cedar Run,3-311,3,pest,low,open,2026-04-07,Resident requested pest control treatment.
+T-0265,cedar,Cedar Run,4-412,4,water_leak,high,in_progress,2026-04-10,Water staining observed near ceiling line; vendor follow-up requested.
+T-0266,canfield,Canfield Park,B-323,B,HVAC,urgent,open,2026-05-04,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0267,canfield,Canfield Park,B-408,B,water_leak,high,in_progress,2026-05-05,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0268,canfield,Canfield Park,B-202,B,HVAC,high,in_progress,2026-05-08,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0269,canfield,Canfield Park,B-202,B,water_leak,high,open,2026-05-04,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0270,canfield,Canfield Park,B-408,B,HVAC,high,in_progress,2026-05-11,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0271,canfield,Canfield Park,B-311,B,HVAC,high,in_progress,2026-05-08,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0272,canfield,Canfield Park,B-408,B,water_leak,high,in_progress,2026-05-10,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.
+T-0273,canfield,Canfield Park,B-214,B,HVAC,urgent,in_progress,2026-05-10,Clustered Building B issue with recurring HVAC performance and water intrusion concerns.

@@ -1,0 +1,14 @@
+<div *ngIf="toolCalls.length" class="tools">
+  <h3>Tool calls</h3>
+  <div class="meta" *ngIf="plannerType">
+    Planner: {{ plannerType }}<span *ngIf="fallbackUsed !== undefined"> · Fallback used: {{ fallbackUsed ? 'yes' : 'no' }}</span>
+  </div>
+  <div class="group" *ngIf="selectedTools.length">
+    <strong>Selected</strong>
+    <span *ngFor="let call of selectedTools">{{ call }}</span>
+  </div>
+  <div class="group">
+    <strong>Executed</strong>
+    <span *ngFor="let call of executedTools.length ? executedTools : toolCalls">{{ call }}</span>
+  </div>
+</div>

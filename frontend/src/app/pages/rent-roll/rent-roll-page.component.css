@@ -1,0 +1,8 @@
+.toolbar {
+  justify-content: flex-start;
+}
+
+.field {
+  min-width: 170px;
+}
+

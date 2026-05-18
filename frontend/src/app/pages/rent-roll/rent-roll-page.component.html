@@ -1,0 +1,62 @@
+<section class="page">
+  <app-loading-state *ngIf="loading" label="Loading rent roll..."></app-loading-state>
+  <app-error-state *ngIf="error" [message]="error"></app-error-state>
+
+  <ng-container *ngIf="data && !loading">
+    <div class="grid metrics-grid">
+      <app-metric-card label="Total Monthly Rent Upside" [value]="money(data.total_monthly_rent_upside)" hint="Occupied and notice units"></app-metric-card>
+      <app-metric-card label="Top Upside Unit" [value]="topUpsideUnit?.unit || 'None'" [hint]="money(topUpsideUnit?.monthly_upside || 0)"></app-metric-card>
+      <app-metric-card label="Units Loaded" [value]="data.rows.length"></app-metric-card>
+    </div>
+
+    <section class="panel">
+      <div class="toolbar">
+        <input class="field" placeholder="Search unit" [(ngModel)]="search">
+        <select class="field" [(ngModel)]="statusFilter">
+          <option value="">All statuses</option>
+          <option value="occupied">Occupied</option>
+          <option value="notice">Notice</option>
+          <option value="vacant">Vacant</option>
+          <option value="make_ready">Make-ready</option>
+        </select>
+        <select class="field" [(ngModel)]="buildingFilter">
+          <option value="">All buildings</option>
+          <option *ngFor="let building of buildings" [value]="building">{{ building }}</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Unit</th>
+            <th>Building</th>
+            <th>Floorplan</th>
+            <th>Status</th>
+            <th>Current Rent</th>
+            <th>Market Rent</th>
+            <th>Monthly Upside</th>
+            <th>Lease End</th>
+            <th>Renovation</th>
+            <th>Make Ready</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let row of rows">
+            <td>{{ row.unit }}</td>
+            <td>{{ row.building }}</td>
+            <td>{{ row.floorplan }}</td>
+            <td>{{ row.status }}</td>
+            <td>{{ money(row.current_rent) }}</td>
+            <td>{{ money(row.market_rent) }}</td>
+            <td>{{ money(row.monthly_upside) }}</td>
+            <td>{{ row.lease_end || 'n/a' }}</td>
+            <td>{{ row.renovation_status }}</td>
+            <td>{{ row.make_ready_status }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </ng-container>
+</section>

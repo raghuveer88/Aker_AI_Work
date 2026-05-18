@@ -1,0 +1,41 @@
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+h3 {
+  width: 100%;
+  margin: 0 0 2px;
+  font-size: 16px;
+}
+
+.meta {
+  width: 100%;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+}
+
+strong {
+  color: #344054;
+  font-size: 13px;
+}
+
+span {
+  border-radius: 999px;
+  background: #edf2f7;
+  color: #344054;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 6px 9px;
+}

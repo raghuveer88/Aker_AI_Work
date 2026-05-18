@@ -1,0 +1,18 @@
+<div class="shell">
+  <header class="topbar">
+    <div>
+      <h1>Multifamily Operations Intelligence Agent</h1>
+      <p>AI-powered property operations, risk, and reporting assistant</p>
+    </div>
+    <app-property-selector></app-property-selector>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <a *ngFor="let tab of tabs" [routerLink]="tab.path" routerLinkActive="active">{{ tab.label }}</a>
+  </nav>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+</div>
+

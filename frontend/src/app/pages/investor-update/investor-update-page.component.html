@@ -1,0 +1,31 @@
+<section class="page">
+  <section class="panel hero-action">
+    <div>
+      <h2>Investor update generator</h2>
+      <p class="muted">Uses deterministic metrics, risk rules, and retrieved latest operating report context before calling OpenAI.</p>
+    </div>
+    <button (click)="generate()" [disabled]="loading">{{ loading ? 'Generating...' : 'Generate Investor Update' }}</button>
+  </section>
+
+  <app-error-state *ngIf="error" [message]="error"></app-error-state>
+
+  <section class="panel response" *ngIf="response">
+    <div class="response-header">
+      <h2>Draft update</h2>
+      <app-confidence-badge [confidence]="response.confidence"></app-confidence-badge>
+    </div>
+    <p class="preline">{{ response.update }}</p>
+    <app-source-list [sources]="response.sources"></app-source-list>
+    <app-tool-call-list
+      [toolCalls]="response.tool_calls"
+      [plannerType]="response.planner_type || ''"
+      [selectedTools]="response.selected_tools || []"
+      [executedTools]="response.executed_tools || []"
+      [fallbackUsed]="response.fallback_used">
+    </app-tool-call-list>
+    <details>
+      <summary>Metrics used</summary>
+      <pre>{{ response.metrics_used | json }}</pre>
+    </details>
+  </section>
+</section>

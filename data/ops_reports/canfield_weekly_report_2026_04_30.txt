@@ -1,0 +1,24 @@
+Property: Canfield Park
+Property ID: canfield
+Report Date: 2026-04-30
+
+Leasing traffic:
+Canfield recorded 24 tours and 11 applications. Prospects asked whether Building B service work near unit B-118 would affect move-in timing for nearby renovated homes.
+
+Resident feedback:
+Residents in Building B reported vendor callback for uneven airflow. The manager is tracking repeat HVAC and water_leak tickets by building/category instead of treating them as isolated work orders.
+
+Maintenance concerns:
+Maintenance focus is Building B, especially unit B-118 and adjacent stacks. Open items include HVAC diagnostics, moisture checks, and resident follow-up after service completion.
+
+Renovation progress:
+Renovated vacant units remain leaseable, but the team is avoiding promises on homes close to active Building B service investigations until vendor notes are reviewed.
+
+Renewal concerns:
+Renewal exposure is secondary to resident communication; affected residents need clear timing, service ownership, and confirmation that repeat tickets are being grouped correctly.
+
+Change since prior report:
+Compared with the prior report, tours changed by -2 and applications changed by 1; the manager noted vendor callback for uneven airflow.
+
+Manager notes:
+For Canfield Park, the onsite team recommends this next action: request photos before closing water-related tickets.

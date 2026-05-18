@@ -1,0 +1,7 @@
+<div class="sources" *ngIf="sources.length">
+  <h3>Sources</h3>
+  <article *ngFor="let source of sources">
+    <div class="meta">{{ source.source_file }} · report date {{ source.report_date }}<span *ngIf="source.chunk_index !== undefined"> · chunk {{ source.chunk_index }}</span></div>
+    <p>{{ source.snippet }}</p>
+  </article>
+</div>

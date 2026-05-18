@@ -1,0 +1,20 @@
+<section class="page">
+  <app-loading-state *ngIf="loading" label="Loading risk cards..."></app-loading-state>
+  <app-error-state *ngIf="error" [message]="error"></app-error-state>
+
+  <div class="risk-columns" *ngIf="!loading">
+    <section class="panel risk-group" *ngFor="let severity of ['high', 'medium', 'low']">
+      <h2>{{ severity | titlecase }} severity</h2>
+      <article *ngFor="let risk of bySeverity(severity)" class="risk-card">
+        <span [class]="'severity ' + severity">{{ severity }}</span>
+        <h3>{{ risk.title }}</h3>
+        <p>{{ risk.evidence }}</p>
+        <div class="action">{{ risk.recommended_action }}</div>
+        <small *ngIf="risk.affected_units?.length">Affected units: {{ risk.affected_units?.join(', ') }}</small>
+        <small *ngIf="risk.affected_buildings?.length">Affected buildings: {{ risk.affected_buildings?.join(', ') }}</small>
+      </article>
+      <p class="muted" *ngIf="!bySeverity(severity).length">No {{ severity }} severity risks detected.</p>
+    </section>
+  </div>
+</section>
+

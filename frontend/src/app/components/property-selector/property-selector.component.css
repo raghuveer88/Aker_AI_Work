@@ -1,0 +1,16 @@
+.selector {
+  display: grid;
+  gap: 5px;
+  min-width: 240px;
+}
+
+span {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+small {
+  color: var(--amber);
+}
+

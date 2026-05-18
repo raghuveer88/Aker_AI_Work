@@ -1,0 +1,24 @@
+Property: Cedar Run
+Property ID: cedar
+Report Date: 2026-04-09
+
+Leasing traffic:
+Cedar Run recorded 37 tours and 7 applications. Leasing follow-up was constrained by unit 3-306 in Building 3, where availability depends on vendor completion timing.
+
+Resident feedback:
+Resident and onsite feedback centered on appliance package mismatch found during final inspection. The team also found records where make_ready_status did not match renovation status.
+
+Maintenance concerns:
+Maintenance items are renovation-adjacent: appliance punch work, flooring callbacks, and make-ready inspection delays are affecting ready-date confidence.
+
+Renovation progress:
+Renovation sequencing remains the primary constraint. Building 3 needs confirmed vendor dates before the unit is treated as available for leasing.
+
+Renewal concerns:
+Renewals are not the main risk, but data quality inconsistencies should be cleaned up before leadership uses the tracker for recommendations.
+
+Change since prior report:
+Compared with the prior report, tours changed by 7 and applications changed by 4; the manager noted appliance package mismatch found during final inspection.
+
+Manager notes:
+For Cedar Run, the onsite team recommends this next action: reconcile renovation tracker status with rent roll availability.

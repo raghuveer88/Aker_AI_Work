@@ -1,0 +1,29 @@
+.sources {
+  display: grid;
+  gap: 10px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.meta {
+  color: var(--accent-dark);
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+p {
+  margin: 0;
+  color: #344054;
+  line-height: 1.45;
+}
+

@@ -1,0 +1,43 @@
+<section class="page">
+  <app-loading-state *ngIf="loading" label="Loading property overview..."></app-loading-state>
+  <app-error-state *ngIf="error" [message]="error"></app-error-state>
+
+  <ng-container *ngIf="overview && !loading">
+    <div class="grid metrics-grid">
+      <app-metric-card label="Occupancy" [value]="overview.metrics.occupancy_rate + '%'" hint="Occupied and notice units"></app-metric-card>
+      <app-metric-card label="Vacant Units" [value]="overview.metrics.vacant_units"></app-metric-card>
+      <app-metric-card label="Make-Ready Units" [value]="overview.metrics.make_ready_units"></app-metric-card>
+      <app-metric-card label="Leases Expiring 60d" [value]="overview.metrics.leases_expiring_60d"></app-metric-card>
+      <app-metric-card label="Monthly Rent Upside" [value]="money(overview.metrics.monthly_rent_upside)" hint="Occupied and notice units"></app-metric-card>
+      <app-metric-card label="Open Maintenance" [value]="overview.metrics.open_maintenance_tickets"></app-metric-card>
+      <app-metric-card label="High-Risk Tickets" [value]="overview.metrics.high_risk_tickets"></app-metric-card>
+      <app-metric-card label="Overall Risk" [value]="overview.metrics.overall_risk_level"></app-metric-card>
+    </div>
+
+    <section class="panel">
+      <h2>Executive summary</h2>
+      <p>{{ overview.executive_summary }}</p>
+    </section>
+
+    <section class="columns">
+      <div class="panel">
+        <h2>Top risks</h2>
+        <article *ngFor="let risk of overview.top_risks" class="risk-row">
+          <span [class]="'severity ' + risk.severity">{{ risk.severity }}</span>
+          <div>
+            <h3>{{ risk.title }}</h3>
+            <p>{{ risk.evidence }}</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="panel">
+        <h2>Recommended actions</h2>
+        <ol>
+          <li *ngFor="let action of overview.recommended_actions">{{ action }}</li>
+        </ol>
+      </div>
+    </section>
+  </ng-container>
+</section>
+
